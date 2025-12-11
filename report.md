@@ -1,13 +1,14 @@
-```markdown
 # Отчет об исследовании системы
 
 ## Базовая информация
 **Команда:** `lsb_release`
 **Результат:**
+```
 Distributor ID: Ubuntu
 Description:    Ubuntu 24.04.3 LTS
 Release:        24.04
 Codename:       noble
+```
 
 Операционная истема: Ubuntu
 
@@ -287,4 +288,3 @@ tcp        LISTEN      0           200                          [::1]:5432      
 Открыты и слушаются порты: 
 TCP: 22, 53, 5432;
 UDP: 53, 68.
-```
