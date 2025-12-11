@@ -4,12 +4,10 @@
 ## Базовая информация
 **Команда:** `lsb_release`
 **Результат:**
-```
 Distributor ID: Ubuntu
 Description:    Ubuntu 24.04.3 LTS
 Release:        24.04
 Codename:       noble
-```
 
 Операционная истема: Ubuntu
 
